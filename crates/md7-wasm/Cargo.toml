@@ -1,0 +1,16 @@
+[package]
+name = "md7-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "WebAssembly bindings for Myrtle Dell Tower 7 (MD 7) IQ City landing page"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+md7-core = { path = "../md7-core" }
+wasm-bindgen = "0.2"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false

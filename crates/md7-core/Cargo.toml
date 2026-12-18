@@ -1,0 +1,8 @@
+[package]
+name = "md7-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core tower guide and visit-notes engine for Myrtle Dell Tower 7 (MD 7) IQ City"
+
+[dependencies]
