@@ -1,0 +1,17 @@
+{
+  "name": "md7-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Myrtle Dell Tower 7 (MD 7) IQ City landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "md7_wasm_bg.wasm",
+    "md7_wasm.js",
+    "md7_wasm.d.ts"
+  ],
+  "main": "md7_wasm.js",
+  "types": "md7_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
